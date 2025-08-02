@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscrição</title>
+</head>
+<body>
+  <h1>Formulário de Inscrição</h1>
+  <form action="#" method="post">
+    <label for="nome"><strong>Nome:</strong></label>
+    <br>
+    <input type="text" name="nome" id="nome" required>
+    <br><br>
+    <label for="email"><strong>Email:</strong></label>
+    <br>
+    <input type="email" name="email" id="email" required>
+    <br><br>
+    <label for="telefone"><strong>Whatsapp:</strong></label>
+    <br>
+    <input type="number" name="telefone" id="telefone" required>
+    <br><br>
+    <label for="checkbox"><strong>Área de atuação:</strong></label>
+    <br>
+    <input type="radio" id="desenvolvimento" name="dev">
+    <label for="desenvolvimento"><strong>Desenvolvimento</strong></label>
+    <input type="radio" id="QA" name="QA">
+    <label for="QA"><strong>Quality Assurance (QA)</strong></label>
+    <input type="radio" id="analise" name="analise">
+    <label for="analise"><strong>Analise de Dados</strong></label>
+    <input type="radio" id="Infra" name="Infra">
+    <label for="Infra"><strong>Infraestrutura</strong></label>
+    <br><br>
+    <label for="obs"><strong>Observações:</strong></label>
+    <br>
+    <textarea name="obs" id="obs" placeholder="Digite sua observação aqui"></textarea>
+    <br><br>
+    <input type="checkbox" name="check" id="check">
+    <label for="check">Desejo receber novidades e ofertas por email.</label>
+    <br>
+    <input type="submit">
+  </form>
+</body>
+</html>
